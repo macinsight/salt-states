@@ -1,3 +1,3 @@
-base:
-  'salt-minion.lab.local':
+main:
+  '*':
     - ssh-comment
