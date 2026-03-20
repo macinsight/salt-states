@@ -1,3 +1,4 @@
 main:
   '*':
     - ssh-comment
+    - motd
